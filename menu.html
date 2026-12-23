@@ -50,8 +50,14 @@
                         <a class="nav-link" href="about.html">About</a>
                     </li>
 
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
                     <li class="nav-item ms-lg-3">
-                        <a href="menu.html" class="btn cafe-btn">Explore Menu</a>
+                        <a href="contact.html" class="btn cafe-btn">
+                            Contact Us
+                        </a>
                     </li>
 
                 </ul>
@@ -63,7 +69,7 @@
 
     <!-- Menu Heading -->
     <section class="page-header">
-        <div class="container text-center">
+        <div class="container text-center reveal">
 
             <p class="section-subtitle">TASTE THE DIFFERENCE</p>
 
@@ -78,11 +84,18 @@
 
 
     <!-- Menu Section -->
-    <section class="menu-section">
+    <section class="menu-section section-padding">
         <div class="container">
 
+            <div class="text-center mb-4 reveal">
+                <h2>Explore Our Favorites</h2>
+                <p class="section-description">
+                    Choose from our selection of coffee, beverages and treats.
+                </p>
+            </div>
+
             <!-- Category Filters -->
-            <div class="menu-filters text-center mb-5">
+            <div class="menu-filters text-center mb-5 reveal">
 
                 <button class="filter-btn active" data-filter="all">
                     All
@@ -110,9 +123,13 @@
             <!-- Menu Items -->
             <div class="row g-4">
 
-                <div class="col-md-6 col-lg-4 menu-item" data-category="coffee">
+                <div class="col-md-6 col-lg-4 menu-item reveal" data-category="coffee">
                     <div class="menu-card">
-                        <img src="assets/images/cappuccino.jpg" alt="Cappuccino">
+                        <div class="menu-image-wrapper">
+                            <img src="assets/images/cappuccino.jpg" alt="Cappuccino">
+                            <span class="menu-tag">Popular</span>
+                        </div>
+
                         <div class="menu-card-content">
                             <h3>Cappuccino</h3>
                             <p>Espresso with steamed milk and foam.</p>
@@ -122,9 +139,12 @@
                 </div>
 
 
-                <div class="col-md-6 col-lg-4 menu-item" data-category="coffee">
+                <div class="col-md-6 col-lg-4 menu-item reveal" data-category="coffee">
                     <div class="menu-card">
-                        <img src="assets/images/cold-coffee.jpg" alt="Cold Coffee">
+                        <div class="menu-image-wrapper">
+                            <img src="assets/images/cold-coffee.jpg" alt="Cold Coffee">
+                        </div>
+
                         <div class="menu-card-content">
                             <h3>Cold Coffee</h3>
                             <p>Chilled creamy coffee with chocolate.</p>
@@ -134,9 +154,12 @@
                 </div>
 
 
-                <div class="col-md-6 col-lg-4 menu-item" data-category="beverages">
+                <div class="col-md-6 col-lg-4 menu-item reveal" data-category="beverages">
                     <div class="menu-card">
-                        <img src="assets/images/tea.jpg" alt="Masala Tea">
+                        <div class="menu-image-wrapper">
+                            <img src="assets/images/tea.jpg" alt="Masala Tea">
+                        </div>
+
                         <div class="menu-card-content">
                             <h3>Masala Tea</h3>
                             <p>Traditional tea with aromatic spices.</p>
@@ -146,9 +169,12 @@
                 </div>
 
 
-                <div class="col-md-6 col-lg-4 menu-item" data-category="snacks">
+                <div class="col-md-6 col-lg-4 menu-item reveal" data-category="snacks">
                     <div class="menu-card">
-                        <img src="assets/images/sandwich.jpg" alt="Grilled Sandwich">
+                        <div class="menu-image-wrapper">
+                            <img src="assets/images/sandwich.jpg" alt="Grilled Sandwich">
+                        </div>
+
                         <div class="menu-card-content">
                             <h3>Grilled Sandwich</h3>
                             <p>Fresh vegetables with melted cheese.</p>
@@ -158,9 +184,12 @@
                 </div>
 
 
-                <div class="col-md-6 col-lg-4 menu-item" data-category="desserts">
+                <div class="col-md-6 col-lg-4 menu-item reveal" data-category="desserts">
                     <div class="menu-card">
-                        <img src="assets/images/brownie.jpg" alt="Chocolate Brownie">
+                        <div class="menu-image-wrapper">
+                            <img src="assets/images/brownie.jpg" alt="Chocolate Brownie">
+                        </div>
+
                         <div class="menu-card-content">
                             <h3>Chocolate Brownie</h3>
                             <p>Rich, soft and delicious chocolate brownie.</p>
@@ -170,9 +199,12 @@
                 </div>
 
 
-                <div class="col-md-6 col-lg-4 menu-item" data-category="desserts">
+                <div class="col-md-6 col-lg-4 menu-item reveal" data-category="desserts">
                     <div class="menu-card">
-                        <img src="assets/images/cake.jpg" alt="Chocolate Cake">
+                        <div class="menu-image-wrapper">
+                            <img src="assets/images/cake.jpg" alt="Chocolate Cake">
+                        </div>
+
                         <div class="menu-card-content">
                             <h3>Chocolate Cake</h3>
                             <p>Delicious chocolate layered cake.</p>
@@ -183,6 +215,19 @@
 
             </div>
 
+        </div>
+    </section>
+
+
+    <!-- Call To Action -->
+    <section class="cta-section">
+        <div class="container text-center reveal">
+            <h2>Have a Question About Our Menu?</h2>
+            <p>We would love to hear from you.</p>
+
+            <a href="contact.html" class="btn cafe-btn">
+                Contact Us
+            </a>
         </div>
     </section>
 
@@ -198,10 +243,11 @@
                 <a href="index.html">Home</a>
                 <a href="menu.html">Menu</a>
                 <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
             </div>
 
             <p class="copyright">
-                © <span id="currentYear">2026</span> BrewBliss Cafe.
+                © <span id="currentYear"></span> BrewBliss Cafe.
                 All Rights Reserved.
             </p>
 

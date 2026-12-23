@@ -36,7 +36,6 @@
             </button>
 
             <div class="collapse navbar-collapse" id="navbarMenu">
-
                 <ul class="navbar-nav ms-auto align-items-lg-center">
 
                     <li class="nav-item">
@@ -51,20 +50,26 @@
                         <a class="nav-link active" href="about.html">About</a>
                     </li>
 
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
                     <li class="nav-item ms-lg-3">
-                        <a href="menu.html" class="btn cafe-btn">Explore Menu</a>
+                        <a href="menu.html" class="btn cafe-btn">
+                            Explore Menu
+                        </a>
                     </li>
 
                 </ul>
-
             </div>
+
         </div>
     </nav>
 
 
     <!-- Page Header -->
     <section class="page-header">
-        <div class="container text-center">
+        <div class="container text-center reveal">
 
             <p class="section-subtitle">GET TO KNOW US</p>
 
@@ -77,17 +82,19 @@
 
 
     <!-- About Section -->
-    <section class="about-section">
+    <section class="about-section section-padding">
         <div class="container">
 
             <div class="row align-items-center g-5">
 
-                <div class="col-lg-6 about-image">
-                    <img src="assets/images/cafe-interior.jpg"
-                        alt="BrewBliss cafe interior">
+                <div class="col-lg-6 about-image reveal">
+                    <div class="about-image-wrapper">
+                        <img src="assets/images/cafe-interior.jpg"
+                            alt="BrewBliss cafe interior">
+                    </div>
                 </div>
 
-                <div class="col-lg-6 about-content">
+                <div class="col-lg-6 about-content reveal">
 
                     <p class="section-subtitle">OUR STORY</p>
 
@@ -104,6 +111,12 @@
                         delicious snacks and a comfortable atmosphere.
                     </p>
 
+                    <p>
+                        Whether you are meeting friends, working on
+                        something important or simply relaxing, BrewBliss
+                        is a place where you can enjoy every moment.
+                    </p>
+
                     <a href="menu.html" class="btn cafe-btn">
                         Explore Our Menu
                     </a>
@@ -116,15 +129,66 @@
     </section>
 
 
-    <!-- Opening Hours and Contact -->
-    <section class="contact-section">
+    <!-- Our Values -->
+    <section class="values-section section-padding">
         <div class="container">
+
+            <div class="text-center mb-5 reveal">
+                <p class="section-subtitle">WHY BREWBLISS</p>
+                <h2>What Makes Us Special?</h2>
+            </div>
 
             <div class="row g-4">
 
-                <div class="col-md-6">
+                <div class="col-md-4 reveal">
+                    <div class="value-card">
+                        <div class="value-icon">☕</div>
+                        <h3>Quality Coffee</h3>
+                        <p>
+                            We focus on serving delicious coffee
+                            prepared with care.
+                        </p>
+                    </div>
+                </div>
 
-                    <div class="info-card">
+                <div class="col-md-4 reveal">
+                    <div class="value-card">
+                        <div class="value-icon">♥</div>
+                        <h3>Made with Love</h3>
+                        <p>
+                            Every drink and treat is prepared
+                            with attention and passion.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-md-4 reveal">
+                    <div class="value-card">
+                        <div class="value-icon">✦</div>
+                        <h3>Cozy Atmosphere</h3>
+                        <p>
+                            A welcoming space to relax,
+                            connect and enjoy your day.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Opening Hours -->
+    <section class="contact-section section-padding">
+        <div class="container">
+
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-md-8 reveal">
+                    <div class="info-card text-center">
+
+                        <p class="section-subtitle">COME VISIT US</p>
 
                         <h2>Opening Hours</h2>
 
@@ -134,25 +198,11 @@
 
                         <p>Sunday: 10:00 AM - 10:00 PM</p>
 
-                    </div>
-
-                </div>
-
-
-                <div class="col-md-6">
-
-                    <div class="info-card">
-
-                        <h2>Contact Us</h2>
-
-                        <p>Email: hello@brewbliss.com</p>
-
-                        <p>Phone: +91 98765 43210</p>
-
-                        <p>Address: Main Street, Maharashtra, India</p>
+                        <a href="contact.html" class="btn cafe-btn mt-3">
+                            Contact Us
+                        </a>
 
                     </div>
-
                 </div>
 
             </div>
@@ -173,10 +223,11 @@
                 <a href="index.html">Home</a>
                 <a href="menu.html">Menu</a>
                 <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
             </div>
 
             <p class="copyright">
-                © <span id="currentYear">2026</span> BrewBliss Cafe.
+                © <span id="currentYear"></span> BrewBliss Cafe.
                 All Rights Reserved.
             </p>
 

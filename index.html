@@ -8,13 +8,10 @@
 
     <title>BrewBliss Cafe | Home</title>
 
-    <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Custom CSS -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -39,7 +36,6 @@
             </button>
 
             <div class="collapse navbar-collapse" id="navbarMenu">
-
                 <ul class="navbar-nav ms-auto align-items-lg-center">
 
                     <li class="nav-item">
@@ -54,6 +50,10 @@
                         <a class="nav-link" href="about.html">About</a>
                     </li>
 
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
                     <li class="nav-item ms-lg-3">
                         <a href="menu.html" class="btn cafe-btn">
                             Explore Menu
@@ -61,8 +61,8 @@
                     </li>
 
                 </ul>
-
             </div>
+
         </div>
     </nav>
 
@@ -70,10 +70,9 @@
     <!-- Hero Section -->
     <section class="hero-section">
         <div class="container">
-
             <div class="row align-items-center">
 
-                <div class="col-lg-6 hero-content">
+                <div class="col-lg-6 hero-content reveal">
 
                     <p class="hero-subtitle">
                         WELCOME TO BREWBLISS CAFE
@@ -81,23 +80,47 @@
 
                     <h1>
                         A Perfect Place For Your
-                        <span>Perfect Coffee.</span>
+                        <span id="typingText"></span>
+                        <span class="typing-cursor">|</span>
                     </h1>
 
                     <p class="hero-description">
                         Enjoy the perfect blend of freshly brewed coffee,
                         delicious treats and beautiful moments.
+                       
                     </p>
 
-                    <a href="menu.html" class="btn cafe-btn hero-btn">
-                        Discover Our Menu
-                    </a>
+                    <div class="hero-buttons">
+                        <a href="menu.html" class="btn cafe-btn hero-btn">
+                            Discover Our Menu
+                        </a>
+
+                        <a href="about.html" class="btn hero-secondary-btn">
+                            Our Story
+                        </a>
+                    </div>
+
+                    <div class="hero-highlights">
+                        <span>Fresh Coffee</span>
+                        <span>Delicious Food</span>
+                        <span>Cozy Atmosphere</span>
+                    </div>
 
                 </div>
 
-                <div class="col-lg-6 hero-image">
-                    <img src="assets/images/hero-coffee.jpg"
-                        alt="Freshly brewed coffee">
+                <div class="col-lg-6 hero-image reveal">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-decoration"></div>
+
+                        <img src="assets/images/hero-coffee.jpg"
+                            alt="Freshly brewed coffee"
+                            class="floating-coffee">
+
+                        <div class="hero-badge">
+                            <span>Made with</span>
+                            <strong>LOVE ♥</strong>
+                        </div>
+                    </div>
                 </div>
 
             </div>
@@ -106,8 +129,8 @@
 
 
     <!-- Welcome Section -->
-    <section class="welcome-section">
-        <div class="container text-center">
+    <section class="welcome-section section-padding">
+        <div class="container text-center reveal">
 
             <p class="section-subtitle">OUR CAFE</p>
 
@@ -117,6 +140,7 @@
                 At BrewBliss, every cup tells a story.
                 Visit us to enjoy delicious coffee,
                 tasty food and a relaxing atmosphere.
+                We make every coffee moment special.
             </p>
 
             <a href="about.html" class="btn cafe-outline-btn">
@@ -128,40 +152,52 @@
 
 
     <!-- Featured Section -->
-    <section class="featured-section">
+    <section class="featured-section section-padding">
         <div class="container">
 
-            <div class="text-center mb-5">
+            <div class="text-center mb-5 reveal">
                 <p class="section-subtitle">OUR SPECIALS</p>
                 <h2>Customer Favorites</h2>
+                <p class="section-description">
+                    Discover some of our most loved treats.
+                </p>
             </div>
 
             <div class="row g-4">
 
-                <div class="col-md-4">
+                <div class="col-md-4 reveal">
                     <div class="featured-card">
-                        <img src="assets/images/cappuccino.jpg"
-                            alt="Cappuccino">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/cappuccino.jpg"
+                                alt="Cappuccino">
+                        </div>
+
                         <h3>Cappuccino</h3>
                         <p>Rich coffee with creamy milk foam.</p>
                         <h4>₹149</h4>
                     </div>
                 </div>
 
-                <div class="col-md-4">
+                <div class="col-md-4 reveal">
                     <div class="featured-card">
-                        <img src="assets/images/cold-coffee.jpg"
-                            alt="Cold Coffee">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/cold-coffee.jpg"
+                                alt="Cold Coffee">
+                        </div>
+
                         <h3>Cold Coffee</h3>
                         <p>Refreshing and delicious cold coffee.</p>
                         <h4>₹129</h4>
                     </div>
                 </div>
 
-                <div class="col-md-4">
+                <div class="col-md-4 reveal">
                     <div class="featured-card">
-                        <img src="assets/images/brownie.jpg"
-                            alt="Chocolate Brownie">
+                        <div class="card-image-wrapper">
+                            <img src="assets/images/brownie.jpg"
+                                alt="Chocolate Brownie">
+                        </div>
+
                         <h3>Chocolate Brownie</h3>
                         <p>Soft and rich chocolate dessert.</p>
                         <h4>₹99</h4>
@@ -170,6 +206,28 @@
 
             </div>
 
+            <div class="text-center mt-5">
+                <a href="menu.html" class="btn cafe-btn">
+                    View Full Menu
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Call To Action -->
+    <section class="cta-section">
+        <div class="container text-center reveal">
+            <p class="section-subtitle">YOUR COFFEE BREAK STARTS HERE</p>
+
+            <h2>Good Coffee Makes Everything Better.</h2>
+
+            <p>Come visit us and enjoy your favorite coffee.</p>
+
+            <a href="contact.html" class="btn cafe-btn">
+                Get In Touch
+            </a>
         </div>
     </section>
 
@@ -186,10 +244,11 @@
                 <a href="index.html">Home</a>
                 <a href="menu.html">Menu</a>
                 <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
             </div>
 
             <p class="copyright">
-                © <span id="currentYear">2026</span> BrewBliss Cafe.
+                © <span id="currentYear"></span> BrewBliss Cafe.
                 All Rights Reserved.
             </p>
 
@@ -197,10 +256,7 @@
     </footer>
 
 
-    <!-- Bootstrap JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
-    <!-- Custom JavaScript -->
     <script src="js/script.js"></script>
 
 </body>
